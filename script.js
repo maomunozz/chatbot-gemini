@@ -1,5 +1,5 @@
 // 1. Configuracion del chatbot
-const API_KEY = "Pega-aqui-tu-APIKEY";
+const API_KEY = "TU_API_KEY_AQUI";
 const MODEL = "gemini-2.5-flash-lite";
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
 const SYSTEM_PROMPT = "Responde siempre en español, de forma clara y breve.";

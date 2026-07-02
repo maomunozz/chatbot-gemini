@@ -1,12 +1,11 @@
 # Chatbot con Google Gemini API
 
-Proyecto principiante para un taller de 60 a 90 minutos.
-
 ## Archivos
 
 - `index.html`: estructura de la interfaz.
 - `style.css`: estilos visuales del chatbot.
 - `script.js`: interaccion, consumo de API y manejo de errores.
+- `logo.png`: logo para la vista del chatbot.
 
 ## Como usar
 
@@ -22,8 +21,8 @@ Este proyecto usa la API key en el navegador solo con fines educativos. En produ
 
 ## Fuente de la API
 
-La app usa el endpoint REST `models.generateContent` de Google Gemini con el modelo `gemini-2.5-flash-lite`, recomendado para talleres porque es ligero y adecuado para muchas pruebas cortas:
+La app usa el endpoint REST `models.generateContent` de Google Gemini con el modelo `gemini-2.5-flash-lite`, para crear tu api key debes tener una cuenta en:
 
 ```txt
-https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent
+https://aistudio.google.com/
 ```
