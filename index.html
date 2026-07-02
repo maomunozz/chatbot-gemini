@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Chatbot con IA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="chat-container">
+      <header class="chat-header">
+        <div class="avatar">
+          <img src="logo.png" alt="Logo Parquesoft" />
+        </div>
+        <div>
+          <h1>Asistente IA</h1>
+          <p>Parquesoft</p>
+        </div>
+      </header>
+
+      <section class="chat-messages" id="chatMessages" aria-live="polite">
+        <article class="message ai"></article>
+      </section>
+
+      <form class="chat-form" id="chatForm">
+        <textarea
+          id="userInput"
+          placeholder="Escribe tu mensaje..."
+          rows="1"
+          required
+        ></textarea>
+
+        <button id="sendBtn" type="submit" title="Enviar mensaje">
+          <svg class="send-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M2 21L23 12 2 3v7l15 2-15 2v7z" />
+          </svg>
+        </button>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
